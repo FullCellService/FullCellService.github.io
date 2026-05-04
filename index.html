@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reparacion de Celulares </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">        
+  <span>📞 6321-4629</span>
+  <span>✉️ reparacionesdecelulares23@gmail.com</span>
+</div>
+
+<header class="navbar">
+  <h2><span class="rojo">Taller</span> de Celulares</h2>
+</header>
+
+<section class="hero">
+  <h1>REPARACIÓN DE CELULARES </h1>
+  <p>Rápido, seguro y garantizado</p>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+
+  <div class="grid">
+
+    <div class="card" onclick="abrirModal('reparaciones')">
+      <img src="https://img.freepik.com/fotos-premium/cerrar-foto-hombre-especialista-mientras-repara-telefono-inteligente-roto-su-lugar-trabajo-herramientas-profesionales_283617-2821.jpg">
+      <h3>🔧 Reparaciones</h3>
+    </div>
+
+    <div class="card" onclick="abrirModal('accesorios')">
+      <img src="https://s.alicdn.com/@img/imgextra/i4/41758992744276710/O1CN01MbQXbc1zREMn7buTd_!!41758992744276710-0-tbvideo.jpg_720x720q50.jpg">
+      <h3>📦 Accesorios</h3>
+    </div>
+
+    <div class="card" onclick="abrirModal('sobre')">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.2Wh3YHFDBBWdOB4ob8scDgHaHa?w=1380&h=1380&rs=1&pid=ImgDetMain&o=7&rm=3">
+      <h3>👨‍🔧 Sobre mí</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    <div id="contenido-modal"></div>
+  </div>
+</div>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <form id="formulario">
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="email" name="correo" placeholder="Correo" required>
+    <textarea name="mensaje" placeholder="Mensaje" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p id="estado"></p>
+</section>
+
+<!-- WHATSAPP -->
+<a href="#" class="whatsapp-btn" id="btn-wsp">💬</a>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="email.js"></script>
+
+</body>
+</html>
